@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T01:46:38.147155+00:00",
-  "count": 393,
+  "updatedAt": "2026-11-30T02:20:38.130341+00:00",
+  "count": 395,
   "items": [
     {
       "id": "apt_2026000426_2026000426",
@@ -10376,6 +10376,50 @@
       "winDate": "2026-12-15",
       "noticeDate": "2026-11-27",
       "verifiedLink": true
+    },
+    {
+      "id": "sh_a3380efa43f2",
+      "name": "NEW[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-11-30",
+      "rEnd": "2026-11-30",
+      "winDate": "2026-11-30",
+      "noticeDate": "2026-11-30",
+      "verifiedLink": false
+    },
+    {
+      "id": "sh_5f33a4e4dc49",
+      "name": "NEW[청년형] 특화형 매입임대주택(구로구) 입주자 모집 공고(운영기관 : 사단법인 길가온복지회)",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-11-30",
+      "rEnd": "2026-11-30",
+      "winDate": "2026-11-30",
+      "noticeDate": "2026-11-30",
+      "verifiedLink": false
     }
   ]
 }
