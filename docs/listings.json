@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T20:48:09.651507+00:00",
-  "count": 411,
+  "updatedAt": "2026-12-04T10:29:11.852097+00:00",
+  "count": 412,
   "items": [
     {
       "id": "apt_2026000426_2026000426",
@@ -10815,6 +10815,28 @@
       "winDate": "2026-12-15",
       "noticeDate": "2026-12-03",
       "verifiedLink": true
+    },
+    {
+      "id": "sh_b4d9b3631ae8",
+      "name": "NEW[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 사단법인 가치있는누림)",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-04",
+      "rEnd": "2026-12-04",
+      "winDate": "2026-12-04",
+      "noticeDate": "2026-12-04",
+      "verifiedLink": false
     }
   ]
 }
