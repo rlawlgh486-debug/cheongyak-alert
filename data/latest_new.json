@@ -1,7 +1,53 @@
 [
   {
-    "id": "sh_61c2ea159e1f",
-    "name": "마곡 이음스테이(도전숙) 입주자 모집 공고",
+    "id": "remndr_2026910321_2026910321",
+    "name": "청라 아크원 푸르지오",
+    "agency": "민간",
+    "sido": "인천",
+    "gu": "서해구",
+    "addr": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+    "sizes": [
+      84
+    ],
+    "type": "매매",
+    "priceMin": 88210,
+    "priceMax": 117100,
+    "deposit": 0,
+    "rent": 0,
+    "households": 324,
+    "special": [],
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
+    "rStart": "2026-12-14",
+    "rEnd": "2026-12-14",
+    "winDate": "2026-12-17",
+    "noticeDate": "2026-12-08"
+  },
+  {
+    "id": "remndr_2026910320_2026910320",
+    "name": "평택 고덕 우미 린 더 프리미어",
+    "agency": "민간",
+    "sido": "경기",
+    "gu": "평택시",
+    "addr": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+    "sizes": [
+      84
+    ],
+    "type": "매매",
+    "priceMin": 66760,
+    "priceMax": 66760,
+    "deposit": 0,
+    "rent": 0,
+    "households": 5,
+    "special": [],
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+    "rStart": "2026-12-14",
+    "rEnd": "2026-12-14",
+    "winDate": "2026-12-17",
+    "noticeDate": "2026-12-08"
+  },
+  {
+    "id": "sh_fb9b1fd165ee",
+    "name": "NEW[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
     "agency": "SH",
     "sido": "서울",
     "gu": "",
@@ -15,10 +61,10 @@
     "households": 0,
     "special": [],
     "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
-    "rStart": "2026-12-07",
-    "rEnd": "2026-12-07",
-    "winDate": "2026-12-07",
-    "noticeDate": "2026-12-07",
+    "rStart": "2026-12-09",
+    "rEnd": "2026-12-09",
+    "winDate": "2026-12-09",
+    "noticeDate": "2026-12-09",
     "verifiedLink": false
   }
 ]

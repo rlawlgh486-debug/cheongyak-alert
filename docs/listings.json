@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:57:05.233532+00:00",
+  "updatedAt": "2026-12-09T05:13:35.493737+00:00",
   "count": 423,
   "items": [
     {
@@ -460,36 +460,6 @@
       "verifiedLink": true
     },
     {
-      "id": "apt_2026000409_2026000409",
-      "name": "의정부우정 A2블록 공공분양주택(본청약)",
-      "agency": "LH",
-      "sido": "경기",
-      "gu": "의정부시",
-      "addr": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 40419,
-      "priceMax": 40646,
-      "deposit": 0,
-      "rent": 0,
-      "households": 185,
-      "special": [
-        "신혼부부",
-        "다자녀가구",
-        "생애최초",
-        "노부모부양",
-        "기관추천"
-      ],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000409&pblancNo=2026000409",
-      "rStart": "2026-09-07",
-      "rEnd": "2026-09-17",
-      "winDate": "2026-10-08",
-      "noticeDate": "2026-08-26",
-      "verifiedLink": true
-    },
-    {
       "id": "rent_2026850046_2026850046",
       "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
       "agency": "민간",
@@ -908,30 +878,6 @@
       "verifiedLink": true
     },
     {
-      "id": "remndr_2026910229_2026910229",
-      "name": "호반써밋 풍무Ⅲ",
-      "agency": "민간",
-      "sido": "김포",
-      "gu": "김포시",
-      "addr": "김포 풍무역세권 B4블록 (경기도 김포시 사우동 458번지 일원)",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 68440,
-      "priceMax": 72210,
-      "deposit": 0,
-      "rent": 0,
-      "households": 4,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910229&pblancNo=2026910229",
-      "rStart": "2026-08-31",
-      "rEnd": "2026-08-31",
-      "winDate": "2026-09-03",
-      "noticeDate": "2026-08-26",
-      "verifiedLink": true
-    },
-    {
       "id": "opt_2026940197_2026940197",
       "name": "수원역 아너스빌 타임원",
       "agency": "민간",
@@ -1210,30 +1156,6 @@
       "rEnd": "20260904",
       "winDate": "20260910",
       "noticeDate": "20260827",
-      "verifiedLink": true
-    },
-    {
-      "id": "opt_2026940179_2026940179",
-      "name": "해링턴플레이스 노원 센트럴(2차)",
-      "agency": "민간",
-      "sido": "서울",
-      "gu": "노원구",
-      "addr": "서울특별시 노원구 노원로 495(상계동 690)",
-      "sizes": [
-        59
-      ],
-      "type": "매매",
-      "priceMin": 86000,
-      "priceMax": 86500,
-      "deposit": 0,
-      "rent": 0,
-      "households": 15,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940179&pblancNo=2026940179",
-      "rStart": "20260831",
-      "rEnd": "20260901",
-      "winDate": "20260904",
-      "noticeDate": "20260826",
       "verifiedLink": true
     },
     {
@@ -11124,6 +11046,76 @@
       "rEnd": "2026-12-07",
       "winDate": "2026-12-07",
       "noticeDate": "2026-12-07",
+      "verifiedLink": false
+    },
+    {
+      "id": "remndr_2026910321_2026910321",
+      "name": "청라 아크원 푸르지오",
+      "agency": "민간",
+      "sido": "인천",
+      "gu": "서해구",
+      "addr": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 88210,
+      "priceMax": 117100,
+      "deposit": 0,
+      "rent": 0,
+      "households": 324,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
+      "rStart": "2026-12-14",
+      "rEnd": "2026-12-14",
+      "winDate": "2026-12-17",
+      "noticeDate": "2026-12-08",
+      "verifiedLink": true
+    },
+    {
+      "id": "remndr_2026910320_2026910320",
+      "name": "평택 고덕 우미 린 더 프리미어",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "평택시",
+      "addr": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 66760,
+      "priceMax": 66760,
+      "deposit": 0,
+      "rent": 0,
+      "households": 5,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+      "rStart": "2026-12-14",
+      "rEnd": "2026-12-14",
+      "winDate": "2026-12-17",
+      "noticeDate": "2026-12-08",
+      "verifiedLink": true
+    },
+    {
+      "id": "sh_fb9b1fd165ee",
+      "name": "NEW[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-09",
+      "rEnd": "2026-12-09",
+      "winDate": "2026-12-09",
+      "noticeDate": "2026-12-09",
       "verifiedLink": false
     }
   ]
