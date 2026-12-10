@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T05:13:35.493737+00:00",
-  "count": 423,
+  "updatedAt": "2026-12-10T09:07:12.996840+00:00",
+  "count": 419,
   "items": [
     {
       "id": "apt_2026000426_2026000426",
@@ -427,39 +427,6 @@
       "verifiedLink": true
     },
     {
-      "id": "apt_2026000416_2026000416",
-      "name": "양주회천지구 A-26블록 공공분양주택",
-      "agency": "LH",
-      "sido": "경기",
-      "gu": "양주시",
-      "addr": "경기도 양주시 덕정동 일원 양주신도시 택지개발지구 내 A-26블록",
-      "sizes": [
-        83,
-        103,
-        104,
-        117
-      ],
-      "type": "매매",
-      "priceMin": 35093,
-      "priceMax": 49201,
-      "deposit": 0,
-      "rent": 0,
-      "households": 792,
-      "special": [
-        "신혼부부",
-        "다자녀가구",
-        "생애최초",
-        "노부모부양",
-        "기관추천"
-      ],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000416&pblancNo=2026000416",
-      "rStart": "2026-09-14",
-      "rEnd": "2026-09-17",
-      "winDate": "2026-10-07",
-      "noticeDate": "2026-08-27",
-      "verifiedLink": true
-    },
-    {
       "id": "rent_2026850046_2026850046",
       "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
       "agency": "민간",
@@ -538,31 +505,6 @@
       "rEnd": "2026-09-08",
       "winDate": "2026-09-11",
       "noticeDate": "2026-09-03",
-      "verifiedLink": true
-    },
-    {
-      "id": "urbty_2026950079_2026950079",
-      "name": "동탄2신도시 동탄역 디에트르 퍼스티지",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "화성시",
-      "addr": "경기도 화성시 여울동 979번지",
-      "sizes": [
-        76,
-        85
-      ],
-      "type": "매매",
-      "priceMin": 73970,
-      "priceMax": 90660,
-      "deposit": 0,
-      "rent": 0,
-      "households": 5,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950079&pblancNo=2026950079&houseSecd=02",
-      "rStart": "2026-09-01",
-      "rEnd": "2026-09-02",
-      "winDate": "2026-09-10",
-      "noticeDate": "2026-08-27",
       "verifiedLink": true
     },
     {
@@ -779,102 +721,6 @@
       "rEnd": "2026-09-02",
       "winDate": "2026-09-07",
       "noticeDate": "2026-08-28",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026910226_2026910226",
-      "name": "에스아이팰리스 강동 센텀Ⅱ(4차)",
-      "agency": "민간",
-      "sido": "서울",
-      "gu": "강동구",
-      "addr": "서울특별시 강동구 길동 386-4 (길동,에스아이팰리스 강동 센텀II)",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 36900,
-      "priceMax": 61900,
-      "deposit": 0,
-      "rent": 0,
-      "households": 7,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910226&pblancNo=2026910226",
-      "rStart": "2026-09-03",
-      "rEnd": "2026-09-04",
-      "winDate": "2026-09-09",
-      "noticeDate": "2026-08-27",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026910224_2026910224",
-      "name": "장위 푸르지오 마크원(2차)",
-      "agency": "민간",
-      "sido": "서울",
-      "gu": "성북구",
-      "addr": "서울특별시 성북구 장위동 68-37 일대",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 73220,
-      "priceMax": 73220,
-      "deposit": 0,
-      "rent": 0,
-      "households": 4,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910224&pblancNo=2026910224",
-      "rStart": "2026-09-01",
-      "rEnd": "2026-09-01",
-      "winDate": "2026-09-04",
-      "noticeDate": "2026-08-27",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026910223_2026910223",
-      "name": "창원 한신더휴 메가센텀",
-      "agency": "민간",
-      "sido": "경남",
-      "gu": "창원시",
-      "addr": "경상남도 창원시 마산회원구 회원동 480-31번지 일대",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 27100,
-      "priceMax": 150340,
-      "deposit": 0,
-      "rent": 0,
-      "households": 430,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910223&pblancNo=2026910223",
-      "rStart": "2026-09-01",
-      "rEnd": "2026-09-01",
-      "winDate": "2026-09-04",
-      "noticeDate": "2026-08-27",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026910221_2026910221",
-      "name": "대방역 여의도 더로드캐슬(5차)",
-      "agency": "민간",
-      "sido": "서울",
-      "gu": "영등포구",
-      "addr": "서울특별시 영등포구 신길동 449-11",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 47750,
-      "priceMax": 48550,
-      "deposit": 0,
-      "rent": 0,
-      "households": 3,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910221&pblancNo=2026910221",
-      "rStart": "2026-09-01",
-      "rEnd": "2026-09-07",
-      "winDate": "2026-09-10",
-      "noticeDate": "2026-08-27",
       "verifiedLink": true
     },
     {
@@ -1130,32 +976,6 @@
       "rEnd": "20260903",
       "winDate": "20260908",
       "noticeDate": "20260901",
-      "verifiedLink": true
-    },
-    {
-      "id": "opt_2026940182_2026940182",
-      "name": "서수원 에피트 센트럴마크(M1BL)(2차)",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "수원시",
-      "addr": "경기도 수원시 권선구 당수동 3001번지 일원 (수원당수 공공주택지구 M1BL)",
-      "sizes": [
-        74,
-        84,
-        103
-      ],
-      "type": "매매",
-      "priceMin": 73300,
-      "priceMax": 91200,
-      "deposit": 0,
-      "rent": 0,
-      "households": 11,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940182&pblancNo=2026940182",
-      "rStart": "20260903",
-      "rEnd": "20260904",
-      "winDate": "20260910",
-      "noticeDate": "20260827",
       "verifiedLink": true
     },
     {
@@ -11099,6 +10919,76 @@
     {
       "id": "sh_fb9b1fd165ee",
       "name": "NEW[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-09",
+      "rEnd": "2026-12-09",
+      "winDate": "2026-12-09",
+      "noticeDate": "2026-12-09",
+      "verifiedLink": false
+    },
+    {
+      "id": "remndr_2026910315_2026910315",
+      "name": "중앙하이츠 구성 플랫폼시티",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "용인시",
+      "addr": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 57730,
+      "priceMax": 85210,
+      "deposit": 0,
+      "rent": 0,
+      "households": 21,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
+      "rStart": "2026-12-14",
+      "rEnd": "2026-12-14",
+      "winDate": "2026-12-17",
+      "noticeDate": "2026-12-09",
+      "verifiedLink": true
+    },
+    {
+      "id": "opt_2026940269_2026940269",
+      "name": "풍무역세권 수자인 그라센트 2차(6차)",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "김포시",
+      "addr": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
+      "sizes": [
+        105
+      ],
+      "type": "매매",
+      "priceMin": 82530,
+      "priceMax": 82530,
+      "deposit": 0,
+      "rent": 0,
+      "households": 6,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269",
+      "rStart": "20261211",
+      "rEnd": "20261215",
+      "winDate": "20261218",
+      "noticeDate": "20261209",
+      "verifiedLink": true
+    },
+    {
+      "id": "sh_77db20351bbe",
+      "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
       "agency": "SH",
       "sido": "서울",
       "gu": "",
