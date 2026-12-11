@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:07:12.996840+00:00",
+  "updatedAt": "2026-12-11T10:43:09.392594+00:00",
   "count": 419,
   "items": [
     {
@@ -371,62 +371,6 @@
       "verifiedLink": true
     },
     {
-      "id": "apt_2026000401_2026000401",
-      "name": "문수데시앙2단지 공가세대 일반공급",
-      "agency": "민간",
-      "sido": "울산",
-      "gu": "울주군",
-      "addr": "울산광역시 울주군 청량읍 율리영해2길 7 (문수데시앙 2단지 아파트) ",
-      "sizes": [
-        89,
-        110
-      ],
-      "type": "매매",
-      "priceMin": 22100,
-      "priceMax": 27900,
-      "deposit": 0,
-      "rent": 0,
-      "households": 22,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000401&pblancNo=2026000401",
-      "rStart": "2026-09-07",
-      "rEnd": "2026-09-08",
-      "winDate": "2026-09-14",
-      "noticeDate": "2026-08-28",
-      "verifiedLink": true
-    },
-    {
-      "id": "apt_2026000399_2026000399",
-      "name": "브라운스톤 월곡 센트럴",
-      "agency": "민간",
-      "sido": "서울",
-      "gu": "성북구",
-      "addr": "서울특별시 성북구 하월곡동 70-4번지 일원",
-      "sizes": [
-        82,
-        103
-      ],
-      "type": "매매",
-      "priceMin": 86200,
-      "priceMax": 107500,
-      "deposit": 0,
-      "rent": 0,
-      "households": 62,
-      "special": [
-        "신혼부부",
-        "다자녀가구",
-        "생애최초",
-        "노부모부양",
-        "기관추천"
-      ],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000399&pblancNo=2026000399",
-      "rStart": "2026-09-07",
-      "rEnd": "2026-09-10",
-      "winDate": "2026-09-16",
-      "noticeDate": "2026-08-28",
-      "verifiedLink": true
-    },
-    {
       "id": "rent_2026850046_2026850046",
       "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
       "agency": "민간",
@@ -652,78 +596,6 @@
       "verifiedLink": true
     },
     {
-      "id": "remndr_2026930030_2026930030",
-      "name": "제일풍경채 검단Ⅳ",
-      "agency": "민간",
-      "sido": "인천",
-      "gu": "검단구",
-      "addr": "인천광역시 검단구 불로동 검단신도시 AA22블록",
-      "sizes": [
-        110
-      ],
-      "type": "매매",
-      "priceMin": 54900,
-      "priceMax": 54900,
-      "deposit": 0,
-      "rent": 0,
-      "households": 1,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930030&pblancNo=2026930030",
-      "rStart": "2026-09-02",
-      "rEnd": "2026-09-02",
-      "winDate": "2026-09-07",
-      "noticeDate": "2026-08-28",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026930029_2026930029",
-      "name": "세종 한신더휴 리저브Ⅱ(행정중심복합도시 1-5생활권 H5블록) [한뜰마을4단지]",
-      "agency": "민간",
-      "sido": "세종",
-      "gu": "",
-      "addr": "세종특별자치시 다솜1로 9",
-      "sizes": [
-        113
-      ],
-      "type": "매매",
-      "priceMin": 39200,
-      "priceMax": 39200,
-      "deposit": 0,
-      "rent": 0,
-      "households": 1,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930029&pblancNo=2026930029",
-      "rStart": "2026-09-02",
-      "rEnd": "2026-09-02",
-      "winDate": "2026-09-07",
-      "noticeDate": "2026-08-28",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026910225_2026910225",
-      "name": "의왕역 SK VIEW",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "의왕시",
-      "addr": "경기도 의왕시 삼동 192-244번지 일원",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 87300,
-      "priceMax": 109300,
-      "deposit": 0,
-      "rent": 0,
-      "households": 17,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910225&pblancNo=2026910225",
-      "rStart": "2026-09-02",
-      "rEnd": "2026-09-02",
-      "winDate": "2026-09-07",
-      "noticeDate": "2026-08-28",
-      "verifiedLink": true
-    },
-    {
       "id": "opt_2026940197_2026940197",
       "name": "수원역 아너스빌 타임원",
       "agency": "민간",
@@ -920,31 +792,6 @@
       "rEnd": "20260908",
       "winDate": "20260911",
       "noticeDate": "20260903",
-      "verifiedLink": true
-    },
-    {
-      "id": "opt_2026940184_2026940184",
-      "name": "더샵 분당센트로(5차)",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "성남시",
-      "addr": "경기도 성남시 분당구 미금로 66",
-      "sizes": [
-        78,
-        84
-      ],
-      "type": "매매",
-      "priceMin": 196300,
-      "priceMax": 207200,
-      "deposit": 0,
-      "rent": 0,
-      "households": 4,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940184&pblancNo=2026940184",
-      "rStart": "20260902",
-      "rEnd": "20260908",
-      "winDate": "20260911",
-      "noticeDate": "20260828",
       "verifiedLink": true
     },
     {
@@ -11007,6 +10854,150 @@
       "winDate": "2026-12-09",
       "noticeDate": "2026-12-09",
       "verifiedLink": false
+    },
+    {
+      "id": "remndr_2026910319_2026910319",
+      "name": "남춘천 센트레빌",
+      "agency": "민간",
+      "sido": "강원",
+      "gu": "춘천시",
+      "addr": "강원특별자치도 춘천시 효자동 681-12 일원",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 46513,
+      "priceMax": 63043,
+      "deposit": 0,
+      "rent": 0,
+      "households": 119,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
+      "rStart": "2026-12-15",
+      "rEnd": "2026-12-15",
+      "winDate": "2026-12-18",
+      "noticeDate": "2026-12-10",
+      "verifiedLink": true
+    },
+    {
+      "id": "remndr_2026910316_2026910316",
+      "name": "연산 센텀 월드메르디앙",
+      "agency": "민간",
+      "sido": "부산",
+      "gu": "연제구",
+      "addr": "부산광역시 연제구 연산동 418-8(외1필지)",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 42316,
+      "priceMax": 42316,
+      "deposit": 0,
+      "rent": 0,
+      "households": 10,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+      "rStart": "2026-12-15",
+      "rEnd": "2026-12-15",
+      "winDate": "2026-12-18",
+      "noticeDate": "2026-12-10",
+      "verifiedLink": true
+    },
+    {
+      "id": "remndr_2026910314_2026910314",
+      "name": "천왕역 모아엘가 트레뷰(12차)",
+      "agency": "민간",
+      "sido": "서울",
+      "gu": "구로구",
+      "addr": "서울특별시 구로구 오리로 1165",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 107600,
+      "priceMax": 108600,
+      "deposit": 0,
+      "rent": 0,
+      "households": 18,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+      "rStart": "2026-12-15",
+      "rEnd": "2026-12-15",
+      "winDate": "2026-12-18",
+      "noticeDate": "2026-12-10",
+      "verifiedLink": true
+    },
+    {
+      "id": "opt_2026940273_2026940273",
+      "name": "서울대벤처타운역 푸르지오",
+      "agency": "민간",
+      "sido": "서울",
+      "gu": "관악구",
+      "addr": "서울특별시 관악구 신림동 316-62번지 일대",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 93796,
+      "priceMax": 93796,
+      "deposit": 0,
+      "rent": 0,
+      "households": 1,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940273&pblancNo=2026940273",
+      "rStart": "20261214",
+      "rEnd": "20261214",
+      "winDate": "20261217",
+      "noticeDate": "20261210",
+      "verifiedLink": true
+    },
+    {
+      "id": "opt_2026940272_2026940272",
+      "name": "숭의역 라온프라이빗 스카이브(2차)",
+      "agency": "민간",
+      "sido": "인천",
+      "gu": "제물포구",
+      "addr": "인천광역시 제물포구 신흥동3가 7-79번지 일원",
+      "sizes": [
+        59
+      ],
+      "type": "매매",
+      "priceMin": 43070,
+      "priceMax": 43190,
+      "deposit": 0,
+      "rent": 0,
+      "households": 5,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940272&pblancNo=2026940272",
+      "rStart": "20261214",
+      "rEnd": "20261214",
+      "winDate": "20261217",
+      "noticeDate": "20261210",
+      "verifiedLink": true
+    },
+    {
+      "id": "opt_2026940270_2026940270",
+      "name": "세종 5-1 양우내안애 아스펜(6차)",
+      "agency": "민간",
+      "sido": "세종",
+      "gu": "(행정중심복합도시",
+      "addr": "세종특별자치시 합강동 22-28번지 일대 (행정중심복합도시 5-1생활권 L12블록)",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 56200,
+      "priceMax": 56600,
+      "deposit": 0,
+      "rent": 0,
+      "households": 8,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940270&pblancNo=2026940270",
+      "rStart": "20261214",
+      "rEnd": "20261214",
+      "winDate": "20261217",
+      "noticeDate": "20261210",
+      "verifiedLink": true
     }
   ]
 }
