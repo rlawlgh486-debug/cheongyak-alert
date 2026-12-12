@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T10:43:09.392594+00:00",
-  "count": 419,
+  "updatedAt": "2026-12-12T10:50:50.617809+00:00",
+  "count": 428,
   "items": [
     {
       "id": "apt_2026000426_2026000426",
@@ -10997,6 +10997,284 @@
       "rEnd": "20261214",
       "winDate": "20261217",
       "noticeDate": "20261210",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000644_2026000644",
+      "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+      "agency": "LH",
+      "sido": "경기",
+      "gu": "시흥시",
+      "addr": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+      "sizes": [
+        73,
+        84
+      ],
+      "type": "매매",
+      "priceMin": 40534,
+      "priceMax": 47048,
+      "deposit": 0,
+      "rent": 0,
+      "households": 110,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+      "rStart": "2026-12-21",
+      "rEnd": "2027-01-05",
+      "winDate": "2027-01-15",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000635_2026000635",
+      "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "시흥시",
+      "addr": "경기도 시흥시 은행동 289-31번지 일원",
+      "sizes": [
+        55,
+        69,
+        84
+      ],
+      "type": "매매",
+      "priceMin": 30977,
+      "priceMax": 44600,
+      "deposit": 0,
+      "rent": 0,
+      "households": 3,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-22",
+      "winDate": "2026-12-29",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000629_2026000629",
+      "name": "힐스테이트 울산역리버포레",
+      "agency": "민간",
+      "sido": "울산",
+      "gu": "울주군",
+      "addr": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
+      "sizes": [
+        114,
+        117
+      ],
+      "type": "매매",
+      "priceMin": 70600,
+      "priceMax": 71400,
+      "deposit": 0,
+      "rent": 0,
+      "households": 436,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-23",
+      "winDate": "2026-12-30",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000624_2026000624",
+      "name": "e편한세상 센텀 리버루체",
+      "agency": "민간",
+      "sido": "부산",
+      "gu": "해운대구",
+      "addr": "부산광역시 해운대구 반여동 668-1번지 일원",
+      "sizes": [
+        69,
+        85,
+        86,
+        111,
+        113
+      ],
+      "type": "매매",
+      "priceMin": 49930,
+      "priceMax": 89020,
+      "deposit": 0,
+      "rent": 0,
+      "households": 259,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-23",
+      "winDate": "2026-12-30",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000610_2026000610",
+      "name": "남한산성입구역 한신더휴 아르크엘",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "성남시",
+      "addr": "경기도 성남시 중원구 금광동 4071번지 일원",
+      "sizes": [
+        22,
+        82,
+        102,
+        103,
+        114,
+        140
+      ],
+      "type": "매매",
+      "priceMin": 19540,
+      "priceMax": 149330,
+      "deposit": 0,
+      "rent": 0,
+      "households": 140,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-24",
+      "winDate": "2026-12-31",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000609_2026000609",
+      "name": "대신 해모로 클래시움",
+      "agency": "민간",
+      "sido": "부산",
+      "gu": "서구",
+      "addr": "부산광역시 서구 서대신동3가 662번지 일원",
+      "sizes": [
+        84,
+        99,
+        111,
+        112,
+        113
+      ],
+      "type": "매매",
+      "priceMin": 58200,
+      "priceMax": 77400,
+      "deposit": 0,
+      "rent": 0,
+      "households": 258,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-23",
+      "winDate": "2026-12-30",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000606_2026000606",
+      "name": "양정엘리온",
+      "agency": "민간",
+      "sido": "부산",
+      "gu": "부산진구",
+      "addr": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+      "sizes": [
+        79,
+        80
+      ],
+      "type": "매매",
+      "priceMin": 50145,
+      "priceMax": 50145,
+      "deposit": 0,
+      "rent": 0,
+      "households": 70,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-23",
+      "winDate": "2026-12-31",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000447_2026000447",
+      "name": "더루나스535",
+      "agency": "민간",
+      "sido": "전남",
+      "gu": "북구",
+      "addr": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
+      "sizes": [
+        84,
+        104,
+        116,
+        117
+      ],
+      "type": "매매",
+      "priceMin": 52080,
+      "priceMax": 72310,
+      "deposit": 0,
+      "rent": 0,
+      "households": 173,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+      "rStart": "2026-12-21",
+      "rEnd": "2026-12-23",
+      "winDate": "2026-12-30",
+      "noticeDate": "2026-12-11",
+      "verifiedLink": true
+    },
+    {
+      "id": "remndr_2026910317_2026910317",
+      "name": "형곡 센트럴 아테라",
+      "agency": "민간",
+      "sido": "경북",
+      "gu": "구미시",
+      "addr": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 38200,
+      "priceMax": 38200,
+      "deposit": 0,
+      "rent": 0,
+      "households": 72,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+      "rStart": "2026-12-16",
+      "rEnd": "2026-12-16",
+      "winDate": "2026-12-21",
+      "noticeDate": "2026-12-11",
       "verifiedLink": true
     }
   ]
