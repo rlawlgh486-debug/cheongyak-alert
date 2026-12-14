@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "sh_396e649fa88f",
+    "name": "NEW동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+    "agency": "SH",
+    "sido": "서울",
+    "gu": "",
+    "addr": "서울",
+    "sizes": [],
+    "type": "확인필요",
+    "priceMin": 0,
+    "priceMax": 0,
+    "deposit": 0,
+    "rent": 0,
+    "households": 0,
+    "special": [],
+    "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+    "rStart": "2026-12-14",
+    "rEnd": "2026-12-14",
+    "winDate": "2026-12-14",
+    "noticeDate": "2026-12-14",
+    "verifiedLink": false
+  },
+  {
+    "id": "sh_1fc0a1cc686e",
+    "name": "NEW[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+    "agency": "SH",
+    "sido": "서울",
+    "gu": "",
+    "addr": "서울",
+    "sizes": [],
+    "type": "확인필요",
+    "priceMin": 0,
+    "priceMax": 0,
+    "deposit": 0,
+    "rent": 0,
+    "households": 0,
+    "special": [],
+    "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+    "rStart": "2026-12-14",
+    "rEnd": "2026-12-14",
+    "winDate": "2026-12-14",
+    "noticeDate": "2026-12-14",
+    "verifiedLink": false
+  }
+]
