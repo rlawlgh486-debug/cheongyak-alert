@@ -309,30 +309,6 @@
       "noticeDate": "2026-09-02",
       "archived_at": "2026-09-16T21:05:14.936230"
     },
-    "rent_2026850046_2026850046": {
-      "id": "rent_2026850046_2026850046",
-      "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
-      "agency": "민간",
-      "sido": "부산",
-      "gu": "강서구",
-      "addr": "부산광역시 강서구 범방동 2008번지",
-      "sizes": [
-        60
-      ],
-      "type": "전세",
-      "priceMin": 0,
-      "priceMax": 0,
-      "deposit": 19380,
-      "rent": 0,
-      "households": 81,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850046&pblancNo=2026850046&houseSecd=03",
-      "rStart": "20260907",
-      "rEnd": "20260908",
-      "winDate": "20260911",
-      "noticeDate": "20260901",
-      "archived_at": "2026-09-15T21:04:13.686486"
-    },
     "urbty_2026950078_2026950078": {
       "id": "urbty_2026950078_2026950078",
       "name": "해링턴 스퀘어 과천",
@@ -708,60 +684,6 @@
       "winDate": "20260911",
       "noticeDate": "20260903",
       "archived_at": "2026-09-17T21:04:53.116274"
-    },
-    "opt_2026940183_2026940183": {
-      "id": "opt_2026940183_2026940183",
-      "name": "브라운스톤 목동",
-      "agency": "민간",
-      "sido": "서울",
-      "gu": "양천구",
-      "addr": "서울특별시 양천구 목동 557번지 일원(서울목동엘에이치참여형가로주택정비사업)",
-      "sizes": [
-        38,
-        39,
-        44,
-        49,
-        59,
-        70,
-        81,
-        84
-      ],
-      "type": "매매",
-      "priceMin": 61130,
-      "priceMax": 132050,
-      "deposit": 0,
-      "rent": 0,
-      "households": 29,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940183&pblancNo=2026940183",
-      "rStart": "20260903",
-      "rEnd": "20260903",
-      "winDate": "20260908",
-      "noticeDate": "20260901",
-      "archived_at": "2026-09-15T21:04:13.686581"
-    },
-    "sh_10a1160808d7": {
-      "id": "sh_10a1160808d7",
-      "name": "[토지지원 사회주택]함께주택4호 401-3호 입주자 모집 공고",
-      "agency": "SH",
-      "sido": "서울",
-      "gu": "",
-      "addr": "서울",
-      "sizes": [],
-      "type": "확인필요",
-      "priceMin": 0,
-      "priceMax": 0,
-      "deposit": 0,
-      "rent": 0,
-      "households": 0,
-      "special": [],
-      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
-      "rStart": "2026-09-09",
-      "rEnd": "2026-09-09",
-      "winDate": "2026-09-09",
-      "noticeDate": "2026-09-09",
-      "verifiedLink": false,
-      "archived_at": "2026-09-15T21:04:13.686589"
     },
     "apt_2026000431_2026000431": {
       "id": "apt_2026000431_2026000431",
@@ -10628,7 +10550,7 @@
       "rEnd": "20261211",
       "winDate": "20261216",
       "noticeDate": "20261204",
-      "archived_at": "2026-12-14T09:15:52.942359"
+      "archived_at": "2026-12-15T15:10:28.590848"
     },
     "sh_3b0f7730d165": {
       "id": "sh_3b0f7730d165",
@@ -10816,7 +10738,7 @@
       "rEnd": "20261215",
       "winDate": "20261218",
       "noticeDate": "20261209",
-      "archived_at": "2026-12-14T09:15:52.942363"
+      "archived_at": "2026-12-15T15:10:28.590857"
     },
     "sh_77db20351bbe": {
       "id": "sh_77db20351bbe",
@@ -10839,7 +10761,7 @@
       "winDate": "2026-12-09",
       "noticeDate": "2026-12-09",
       "verifiedLink": false,
-      "archived_at": "2026-12-14T09:15:52.942373"
+      "archived_at": "2026-12-15T15:10:28.590865"
     },
     "remndr_2026910319_2026910319": {
       "id": "remndr_2026910319_2026910319",
@@ -10935,7 +10857,7 @@
       "rEnd": "20261214",
       "winDate": "20261217",
       "noticeDate": "20261210",
-      "archived_at": "2026-12-14T09:15:52.942354"
+      "archived_at": "2026-12-15T15:10:28.590844"
     },
     "opt_2026940272_2026940272": {
       "id": "opt_2026940272_2026940272",
@@ -10959,7 +10881,7 @@
       "rEnd": "20261214",
       "winDate": "20261217",
       "noticeDate": "20261210",
-      "archived_at": "2026-12-14T09:15:52.942357"
+      "archived_at": "2026-12-15T15:10:28.590847"
     },
     "opt_2026940270_2026940270": {
       "id": "opt_2026940270_2026940270",
@@ -10983,7 +10905,7 @@
       "rEnd": "20261214",
       "winDate": "20261217",
       "noticeDate": "20261210",
-      "archived_at": "2026-12-14T09:15:52.942361"
+      "archived_at": "2026-12-15T15:10:28.590851"
     },
     "apt_2026000644_2026000644": {
       "id": "apt_2026000644_2026000644",
@@ -11308,8 +11230,101 @@
       "noticeDate": "2026-12-14",
       "verifiedLink": false,
       "archived_at": "2026-12-14T09:15:52.942371"
+    },
+    "rent_2026850059_2026850059": {
+      "id": "rent_2026850059_2026850059",
+      "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
+      "agency": "민간",
+      "sido": "부산",
+      "gu": "강서구",
+      "addr": "부산광역시 강서구 범방동 2008번지",
+      "sizes": [
+        60
+      ],
+      "type": "전세",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 19380,
+      "rent": 0,
+      "households": 75,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03",
+      "rStart": "20261221",
+      "rEnd": "20261222",
+      "winDate": "20261228",
+      "noticeDate": "20261214",
+      "archived_at": "2026-12-15T15:10:28.590833"
+    },
+    "sh_3327b9adc64e": {
+      "id": "sh_3327b9adc64e",
+      "name": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 백암복지재단)",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-15",
+      "rEnd": "2026-12-15",
+      "winDate": "2026-12-15",
+      "noticeDate": "2026-12-15",
+      "verifiedLink": false,
+      "archived_at": "2026-12-15T15:10:28.590859"
+    },
+    "sh_eed2522b7da7": {
+      "id": "sh_eed2522b7da7",
+      "name": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-14",
+      "rEnd": "2026-12-14",
+      "winDate": "2026-12-14",
+      "noticeDate": "2026-12-14",
+      "verifiedLink": false,
+      "archived_at": "2026-12-15T15:10:28.590861"
+    },
+    "sh_c751cca2c746": {
+      "id": "sh_c751cca2c746",
+      "name": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-14",
+      "rEnd": "2026-12-14",
+      "winDate": "2026-12-14",
+      "noticeDate": "2026-12-14",
+      "verifiedLink": false,
+      "archived_at": "2026-12-15T15:10:28.590863"
     }
   },
-  "last_update": "2026-12-14T09:15:52.951551",
-  "total_archived": 430
+  "last_update": "2026-12-15T15:10:28.600670",
+  "total_archived": 431
 }
