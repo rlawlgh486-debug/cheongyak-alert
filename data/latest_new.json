@@ -1,24 +1,20 @@
 [
   {
-    "id": "apt_2026000634_2026000634",
-    "name": "영등 해모로 에클라임",
-    "agency": "민간",
-    "sido": "전북",
-    "gu": "익산시",
-    "addr": "전북특별자치도 익산시 영등동 530-1번지",
+    "id": "apt_2026000646_2026000646",
+    "name": "힐스테이트 고덕엘리스트 A35BL",
+    "agency": "LH",
+    "sido": "경기",
+    "gu": "평택시",
+    "addr": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
     "sizes": [
-      62,
-      81,
-      102,
-      113,
-      114
+      110
     ],
     "type": "매매",
-    "priceMin": 25400,
-    "priceMax": 51000,
+    "priceMin": 57261,
+    "priceMax": 57936,
     "deposit": 0,
     "rent": 0,
-    "households": 393,
+    "households": 753,
     "special": [
       "신혼부부",
       "다자녀가구",
@@ -26,14 +22,125 @@
       "노부모부양",
       "기관추천"
     ],
-    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
-    "rStart": "2026-12-21",
-    "rEnd": "2026-12-23",
-    "winDate": "2026-12-30",
-    "noticeDate": "2026-12-16"
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+    "rStart": "2026-12-22",
+    "rEnd": "2026-12-24",
+    "winDate": "2027-01-04",
+    "noticeDate": "2026-12-17"
   },
   {
-    "id": "sh_eda3790f9469",
+    "id": "apt_2026000645_2026000645",
+    "name": "힐스테이트 고덕엘리스트 A34BL",
+    "agency": "LH",
+    "sido": "경기",
+    "gu": "평택시",
+    "addr": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
+    "sizes": [
+      81,
+      82
+    ],
+    "type": "매매",
+    "priceMin": 44725,
+    "priceMax": 45398,
+    "deposit": 0,
+    "rent": 0,
+    "households": 679,
+    "special": [
+      "신혼부부",
+      "다자녀가구",
+      "생애최초",
+      "노부모부양",
+      "기관추천"
+    ],
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
+    "rStart": "2026-12-22",
+    "rEnd": "2026-12-24",
+    "winDate": "2027-01-05",
+    "noticeDate": "2026-12-17"
+  },
+  {
+    "id": "apt_2026000640_2026000640",
+    "name": "힐스테이트 고덕엘리스트 A31BL",
+    "agency": "LH",
+    "sido": "경기",
+    "gu": "평택시",
+    "addr": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+    "sizes": [
+      111
+    ],
+    "type": "매매",
+    "priceMin": 56578,
+    "priceMax": 57146,
+    "deposit": 0,
+    "rent": 0,
+    "households": 690,
+    "special": [
+      "신혼부부",
+      "다자녀가구",
+      "생애최초",
+      "노부모부양",
+      "기관추천"
+    ],
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+    "rStart": "2026-12-22",
+    "rEnd": "2026-12-24",
+    "winDate": "2027-01-06",
+    "noticeDate": "2026-12-17"
+  },
+  {
+    "id": "apt_2026000623_2026000623",
+    "name": "대전도안 라온프라이빗",
+    "agency": "민간",
+    "sido": "대전",
+    "gu": "서구",
+    "addr": "대전광역시 서구 도안동 1573 번지 일원",
+    "sizes": [
+      110
+    ],
+    "type": "매매",
+    "priceMin": 69440,
+    "priceMax": 70060,
+    "deposit": 0,
+    "rent": 0,
+    "households": 264,
+    "special": [
+      "신혼부부",
+      "다자녀가구",
+      "생애최초",
+      "노부모부양",
+      "기관추천"
+    ],
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+    "rStart": "2026-12-28",
+    "rEnd": "2026-12-30",
+    "winDate": "2027-01-06",
+    "noticeDate": "2026-12-17"
+  },
+  {
+    "id": "remndr_2026910324_2026910324",
+    "name": "두산위브더제니스 센트럴 사하",
+    "agency": "민간",
+    "sido": "부산",
+    "gu": "사하구",
+    "addr": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+    "sizes": [
+      84
+    ],
+    "type": "매매",
+    "priceMin": 46000,
+    "priceMax": 46000,
+    "deposit": 0,
+    "rent": 0,
+    "households": 1,
+    "special": [],
+    "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+    "rStart": "2026-12-22",
+    "rEnd": "2026-12-22",
+    "winDate": "2026-12-28",
+    "noticeDate": "2026-12-17"
+  },
+  {
+    "id": "sh_d9fc71abddf5",
     "name": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급(2026. 11. 30.) 인터넷 청약 신청 경쟁률 공지",
     "agency": "SH",
     "sido": "서울",
@@ -48,10 +155,32 @@
     "households": 0,
     "special": [],
     "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
-    "rStart": "2026-12-16",
-    "rEnd": "2026-12-16",
-    "winDate": "2026-12-16",
-    "noticeDate": "2026-12-16",
+    "rStart": "2026-12-17",
+    "rEnd": "2026-12-17",
+    "winDate": "2026-12-17",
+    "noticeDate": "2026-12-17",
+    "verifiedLink": false
+  },
+  {
+    "id": "sh_7b8be4502330",
+    "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+    "agency": "SH",
+    "sido": "서울",
+    "gu": "",
+    "addr": "서울",
+    "sizes": [],
+    "type": "확인필요",
+    "priceMin": 0,
+    "priceMax": 0,
+    "deposit": 0,
+    "rent": 0,
+    "households": 0,
+    "special": [],
+    "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+    "rStart": "2026-12-17",
+    "rEnd": "2026-12-17",
+    "winDate": "2026-12-17",
+    "noticeDate": "2026-12-17",
     "verifiedLink": false
   }
 ]
