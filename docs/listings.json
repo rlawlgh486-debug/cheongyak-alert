@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T00:01:14.328482+00:00",
-  "count": 419,
+  "updatedAt": "2026-12-19T00:00:16.704886+00:00",
+  "count": 428,
   "items": [
     {
       "id": "remndr_2026910237_2026910237",
@@ -10960,6 +10960,273 @@
       "rEnd": "2026-12-17",
       "winDate": "2026-12-17",
       "noticeDate": "2026-12-17",
+      "verifiedLink": false
+    },
+    {
+      "id": "apt_2026000648_2026000648",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "agency": "LH",
+      "sido": "경기",
+      "gu": "수원시",
+      "addr": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+      "sizes": [
+        83,
+        103,
+        117
+      ],
+      "type": "매매",
+      "priceMin": 50801,
+      "priceMax": 72515,
+      "deposit": 0,
+      "rent": 0,
+      "households": 394,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-30",
+      "winDate": "2027-01-14",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000642_2026000642",
+      "name": "지웰 엘리움 양주 덕계역(2회차)",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "양주시",
+      "addr": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+      "sizes": [
+        68
+      ],
+      "type": "매매",
+      "priceMin": 35100,
+      "priceMax": 35100,
+      "deposit": 0,
+      "rent": 0,
+      "households": 240,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-30",
+      "winDate": "2027-01-06",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000641_2026000641",
+      "name": "엘리프 진주",
+      "agency": "민간",
+      "sido": "경남",
+      "gu": "진주시",
+      "addr": "경상남도 진주시 판문동 242-1 일원",
+      "sizes": [
+        110,
+        120,
+        126
+      ],
+      "type": "매매",
+      "priceMin": 53200,
+      "priceMax": 56300,
+      "deposit": 0,
+      "rent": 0,
+      "households": 588,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-30",
+      "winDate": "2027-01-06",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000628_2026000628",
+      "name": "영종에테르자이르네",
+      "agency": "민간",
+      "sido": "인천",
+      "gu": "영종구",
+      "addr": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
+      "sizes": [
+        109,
+        110,
+        111,
+        139
+      ],
+      "type": "매매",
+      "priceMin": 58670,
+      "priceMax": 78078,
+      "deposit": 0,
+      "rent": 0,
+      "households": 438,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-30",
+      "winDate": "2027-01-07",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000620_2026000620",
+      "name": "괴정역 푸르지오 더 센트럴",
+      "agency": "민간",
+      "sido": "부산",
+      "gu": "사하구",
+      "addr": "부산광역시 사하구 괴정동 530-13번지 일원",
+      "sizes": [
+        81,
+        82
+      ],
+      "type": "매매",
+      "priceMin": 55300,
+      "priceMax": 56300,
+      "deposit": 0,
+      "rent": 0,
+      "households": 228,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-30",
+      "winDate": "2027-01-07",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000616_2026000616",
+      "name": "검단 서해그랑블 라비에",
+      "agency": "민간",
+      "sido": "인천",
+      "gu": "검단구",
+      "addr": "인천광역시 검단구 왕길동 산136번지 일원",
+      "sizes": [
+        112,
+        113
+      ],
+      "type": "매매",
+      "priceMin": 59180,
+      "priceMax": 59980,
+      "deposit": 0,
+      "rent": 0,
+      "households": 620,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-30",
+      "winDate": "2027-01-07",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000569_2026000569",
+      "name": "에르노 클래식 청주",
+      "agency": "민간",
+      "sido": "충북",
+      "gu": "청주시",
+      "addr": "충청북도 청주시 청원구 오창읍 양청리 801번지 일원",
+      "sizes": [
+        120,
+        121,
+        137
+      ],
+      "type": "매매",
+      "priceMin": 54835,
+      "priceMax": 66267,
+      "deposit": 0,
+      "rent": 0,
+      "households": 612,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+      "rStart": "2026-12-28",
+      "rEnd": "2026-12-31",
+      "winDate": "2027-01-08",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "remndr_2026910323_2026910323",
+      "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "화성시",
+      "addr": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 46960,
+      "priceMax": 54820,
+      "deposit": 0,
+      "rent": 0,
+      "households": 7,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+      "rStart": "2026-12-23",
+      "rEnd": "2026-12-23",
+      "winDate": "2026-12-29",
+      "noticeDate": "2026-12-18",
+      "verifiedLink": true
+    },
+    {
+      "id": "sh_6569de20fbde",
+      "name": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급 (2026. 11. 30.) 인터넷 청약 최종 경쟁률 공지",
+      "agency": "SH",
+      "sido": "서울",
+      "gu": "",
+      "addr": "서울",
+      "sizes": [],
+      "type": "확인필요",
+      "priceMin": 0,
+      "priceMax": 0,
+      "deposit": 0,
+      "rent": 0,
+      "households": 0,
+      "special": [],
+      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
+      "rStart": "2026-12-18",
+      "rEnd": "2026-12-18",
+      "winDate": "2026-12-18",
+      "noticeDate": "2026-12-18",
       "verifiedLink": false
     }
   ]
