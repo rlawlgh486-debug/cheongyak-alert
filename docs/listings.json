@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T23:39:08.430371+00:00",
-  "count": 428,
+  "updatedAt": "2026-12-21T00:02:05.972917+00:00",
+  "count": 425,
   "items": [
     {
       "id": "remndr_2026910237_2026910237",
@@ -120,56 +120,6 @@
       "rEnd": "20260911",
       "winDate": "20260916",
       "noticeDate": "20260908",
-      "verifiedLink": true
-    },
-    {
-      "id": "opt_2026940191_2026940191",
-      "name": "고덕신도시 아테라 A-63블록 공공분양주택",
-      "agency": "LH",
-      "sido": "경기",
-      "gu": "평택시",
-      "addr": "경기도 평택시 고덕동, 고덕면 일원(평택고덕국제화계획지구 내 A-63BL)",
-      "sizes": [
-        74,
-        84
-      ],
-      "type": "매매",
-      "priceMin": 47552,
-      "priceMax": 53908,
-      "deposit": 0,
-      "rent": 0,
-      "households": 49,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940191&pblancNo=2026940191",
-      "rStart": "20260909",
-      "rEnd": "20260914",
-      "winDate": "20260917",
-      "noticeDate": "20260907",
-      "verifiedLink": true
-    },
-    {
-      "id": "opt_2026940187_2026940187",
-      "name": "풍무역세권 수자인 그라센트 2차(3차)",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "김포시",
-      "addr": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
-      "sizes": [
-        84,
-        105
-      ],
-      "type": "매매",
-      "priceMin": 71150,
-      "priceMax": 82530,
-      "deposit": 0,
-      "rent": 0,
-      "households": 8,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940187&pblancNo=2026940187",
-      "rStart": "20260909",
-      "rEnd": "20260910",
-      "winDate": "20260915",
-      "noticeDate": "20260907",
       "verifiedLink": true
     },
     {
@@ -1241,28 +1191,6 @@
       "winDate": "2026-09-29",
       "noticeDate": "2026-09-17",
       "verifiedLink": true
-    },
-    {
-      "id": "sh_15f6037b8808",
-      "name": "2026년 2차 희망하우징(공공기숙사) 입주자 모집공고(2026. 9. 17.)",
-      "agency": "SH",
-      "sido": "서울",
-      "gu": "",
-      "addr": "서울",
-      "sizes": [],
-      "type": "확인필요",
-      "priceMin": 0,
-      "priceMax": 0,
-      "deposit": 0,
-      "rent": 0,
-      "households": 0,
-      "special": [],
-      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
-      "rStart": "2026-09-17",
-      "rEnd": "2026-09-17",
-      "winDate": "2026-09-17",
-      "noticeDate": "2026-09-17",
-      "verifiedLink": false
     },
     {
       "id": "apt_2026820011_2026820011",
