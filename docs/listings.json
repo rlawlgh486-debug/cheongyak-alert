@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T00:44:59.971951+00:00",
-  "count": 413,
+  "updatedAt": "2026-12-27T00:14:41.567852+00:00",
+  "count": 412,
   "items": [
     {
       "id": "rent_2026850048_2026850048",
@@ -1129,28 +1129,6 @@
       "rEnd": "2026-09-23",
       "winDate": "2026-09-23",
       "noticeDate": "2026-09-23",
-      "verifiedLink": false
-    },
-    {
-      "id": "sh_059b4777c3b0",
-      "name": "NEW[토지지원 사회주택]유니버설디자인하우스_망우 입주자 모집 공고",
-      "agency": "SH",
-      "sido": "서울",
-      "gu": "",
-      "addr": "서울",
-      "sizes": [],
-      "type": "확인필요",
-      "priceMin": 0,
-      "priceMax": 0,
-      "deposit": 0,
-      "rent": 0,
-      "households": 0,
-      "special": [],
-      "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/list.do?multi_itm_seq=2",
-      "rStart": "2026-09-28",
-      "rEnd": "2026-09-28",
-      "winDate": "2026-09-28",
-      "noticeDate": "2026-09-28",
       "verifiedLink": false
     },
     {
