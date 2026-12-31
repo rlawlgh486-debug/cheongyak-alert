@@ -1,105 +1,7 @@
 {
-  "updatedAt": "2026-12-30T01:44:17.678467+00:00",
-  "count": 407,
+  "updatedAt": "2026-12-31T01:26:25.156523+00:00",
+  "count": 408,
   "items": [
-    {
-      "id": "apt_2026000454_2026000454",
-      "name": "천안 용곡 두산위브(조합원 취소분)",
-      "agency": "민간",
-      "sido": "충남",
-      "gu": "천안시",
-      "addr": "충청남도 천안시 동남구 풍세로 801(용곡동 617번지)",
-      "sizes": [
-        109,
-        110,
-        147
-      ],
-      "type": "매매",
-      "priceMin": 45050,
-      "priceMax": 61100,
-      "deposit": 0,
-      "rent": 0,
-      "households": 7,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000454&pblancNo=2026000454",
-      "rStart": "2026-09-28",
-      "rEnd": "2026-09-29",
-      "winDate": "2026-10-06",
-      "noticeDate": "2026-09-17",
-      "verifiedLink": true
-    },
-    {
-      "id": "urbty_2026950084_2026950084",
-      "name": "호반써밋 풍무Ⅱ",
-      "agency": "민간",
-      "sido": "김포",
-      "gu": "김포시",
-      "addr": "김포 풍무역세권 C5블록 (경기도 김포시 사우동 527-1 일원)",
-      "sizes": [
-        85
-      ],
-      "type": "매매",
-      "priceMin": 53600,
-      "priceMax": 53600,
-      "deposit": 0,
-      "rent": 0,
-      "households": 14,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950084&pblancNo=2026950084&houseSecd=02",
-      "rStart": "2026-09-22",
-      "rEnd": "2026-09-22",
-      "winDate": "2026-09-29",
-      "noticeDate": "2026-09-17",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026930031_2026930031",
-      "name": "철산자이 브리에르",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "광명시",
-      "addr": "경기도 광명시 철산동 105번지 일원",
-      "sizes": [
-        81
-      ],
-      "type": "매매",
-      "priceMin": 80170,
-      "priceMax": 86670,
-      "deposit": 0,
-      "rent": 0,
-      "households": 2,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930031&pblancNo=2026930031",
-      "rStart": "2026-09-22",
-      "rEnd": "2026-09-23",
-      "winDate": "2026-09-30",
-      "noticeDate": "2026-09-17",
-      "verifiedLink": true
-    },
-    {
-      "id": "remndr_2026910236_2026910236",
-      "name": "철산자이 더 헤리티지",
-      "agency": "민간",
-      "sido": "경기",
-      "gu": "광명시",
-      "addr": "경기도 광명시 철산동 235번지 일원",
-      "sizes": [
-        84
-      ],
-      "type": "매매",
-      "priceMin": 75700,
-      "priceMax": 80800,
-      "deposit": 0,
-      "rent": 0,
-      "households": 4,
-      "special": [],
-      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910236&pblancNo=2026910236",
-      "rStart": "2026-09-22",
-      "rEnd": "2026-09-22",
-      "winDate": "2026-09-29",
-      "noticeDate": "2026-09-17",
-      "verifiedLink": true
-    },
     {
       "id": "apt_2026820011_2026820011",
       "name": "시흥하중지구 A-4블록 신혼희망타운(공공분양) 추가입주자모집",
@@ -10657,6 +10559,150 @@
       "winDate": "2026-12-29",
       "noticeDate": "2026-12-29",
       "verifiedLink": false
+    },
+    {
+      "id": "apt_2026820016_2026820016",
+      "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+      "agency": "LH",
+      "sido": "경기",
+      "gu": "안산시",
+      "addr": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록",
+      "sizes": [
+        82,
+        83
+      ],
+      "type": "매매",
+      "priceMin": 45906,
+      "priceMax": 45914,
+      "deposit": 0,
+      "rent": 0,
+      "households": 280,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+      "rStart": "2027-01-11",
+      "rEnd": "2027-01-19",
+      "winDate": "2027-01-29",
+      "noticeDate": "2026-12-30",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000656_2026000656",
+      "name": "고양창릉지구 S-2블록 공공분양주택",
+      "agency": "LH",
+      "sido": "경기",
+      "gu": "고양시",
+      "addr": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+      "sizes": [
+        84,
+        119,
+        120
+      ],
+      "type": "매매",
+      "priceMin": 60290,
+      "priceMax": 86703,
+      "deposit": 0,
+      "rent": 0,
+      "households": 773,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+      "rStart": "2027-01-25",
+      "rEnd": "2027-01-27",
+      "winDate": "2027-02-17",
+      "noticeDate": "2026-12-30",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000655_2026000655",
+      "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+      "agency": "LH",
+      "sido": "경기",
+      "gu": "고양시",
+      "addr": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+      "sizes": [
+        84,
+        120
+      ],
+      "type": "매매",
+      "priceMin": 59668,
+      "priceMax": 84208,
+      "deposit": 0,
+      "rent": 0,
+      "households": 284,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+      "rStart": "2027-01-25",
+      "rEnd": "2027-01-27",
+      "winDate": "2027-02-18",
+      "noticeDate": "2026-12-30",
+      "verifiedLink": true
+    },
+    {
+      "id": "apt_2026000647_2026000647",
+      "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+      "agency": "민간",
+      "sido": "경기",
+      "gu": "구리시",
+      "addr": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+      "sizes": [
+        109,
+        111,
+        132,
+        144
+      ],
+      "type": "매매",
+      "priceMin": 79500,
+      "priceMax": 91300,
+      "deposit": 0,
+      "rent": 0,
+      "households": 734,
+      "special": [
+        "신혼부부",
+        "다자녀가구",
+        "생애최초",
+        "노부모부양",
+        "기관추천"
+      ],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+      "rStart": "2027-01-11",
+      "rEnd": "2027-01-13",
+      "winDate": "2027-01-19",
+      "noticeDate": "2026-12-30",
+      "verifiedLink": true
+    },
+    {
+      "id": "remndr_2026910333_2026910333",
+      "name": "더샵 천안라크원",
+      "agency": "민간",
+      "sido": "충남",
+      "gu": "천안시",
+      "addr": "충청남도 천안시 서북구 부대동 354번지 일원",
+      "sizes": [
+        84
+      ],
+      "type": "매매",
+      "priceMin": 66180,
+      "priceMax": 93560,
+      "deposit": 0,
+      "rent": 0,
+      "households": 458,
+      "special": [],
+      "link": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910333&pblancNo=2026910333",
+      "rStart": "2027-01-04",
+      "rEnd": "2027-01-04",
+      "winDate": "2027-01-07",
+      "noticeDate": "2026-12-30",
+      "verifiedLink": true
     }
   ]
 }
